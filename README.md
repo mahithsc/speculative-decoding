@@ -1,1 +1,1 @@
-A neive implementation of spculative decoding.
+A naive implementation of spculative decoding.
